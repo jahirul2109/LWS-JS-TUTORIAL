@@ -2,7 +2,7 @@ function longestString (names){
  let longestWord = '';
  let lgWordLength = longestWord.length;
  for (name of names) {
-    if (name.length > lgWordLength){
+    if (let name.length > lgWordLength){
         longestWord = name;
     }
     
@@ -10,4 +10,4 @@ function longestString (names){
  return [longestWord, names.indexOf(longestWord)]
 }
 console.log(longestString (["md jahirul", "mohammad rabiul", "Shiek ripion", "maksudur rohoman attarai"]));
-console.log(name);
+// output : ["maksudur rohoman attarai", 3]
